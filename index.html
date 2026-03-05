@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job Application Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Job Application Tracker</h1>
+
+    <div class="form">
+      <input type="text" id="company" placeholder="Company Name">
+      <input type="text" id="role" placeholder="Role">
+      
+      <select id="status">
+        <option value="Applied">Applied</option>
+        <option value="Interview">Interview</option>
+        <option value="Rejected">Rejected</option>
+        <option value="Offer">Offer</option>
+      </select>
+
+      <button onclick="addApplication()">Add Application</button>
+    </div>
+
+    <div class="filter">
+      <select id="filterStatus" onchange="filterApplications()">
+        <option value="All">All</option>
+        <option value="Applied">Applied</option>
+        <option value="Interview">Interview</option>
+        <option value="Rejected">Rejected</option>
+        <option value="Offer">Offer</option>
+      </select>
+    </div>
+
+    <h3>Total Applications: <span id="totalCount">0</span></h3>
+
+    <ul id="applicationList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
